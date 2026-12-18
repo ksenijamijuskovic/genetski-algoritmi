@@ -1,0 +1,18 @@
+Najbolji hromozom: [22, 18, 3, 7, 14]
+Dan             Vrijeme  Predmet                          Studenata
+Ponedjeljak     11:45    Strukture i algoritmi            7
+Utorak          09:45    Filozofija nauke                 4
+Srijeda         13:30    Komunikacije i kultura govora    7
+Četvrtak        11:45    Baze podataka                    7
+Petak           09:45    Digitalna elektronika            5
+Najbolja početna kazna: 105
+Konačna najbolja kazna: 100
+Prva iteracija dostizanja konačne kazne: 22
+Odbačeni nevalidni potomci: 49
+Vrijeme optimizacije: 0.0072 s
+
+Eksperiment: 30 nezavisnih pokretanja po vrijednosti mutacije
+pm | min | prosjek | max | uspjeh (kazna 90)
+0.01 | 90 | 94.00 | 100 | 18/30
+0.05 | 90 | 94.67 | 100 | 16/30
+0.10 | 90 | 92.33 | 100 | 23/30
